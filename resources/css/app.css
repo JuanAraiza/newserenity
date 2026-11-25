@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+@layer components {
+    .sr-header-pill {
+        @apply inline-flex items-center rounded-full border border-slate-300 bg-white px-3 sm:px-4 py-1.5 sm:py-2 hover:bg-slate-100 transition-colors;
+    }
+
+    .sr-text-muted {
+        @apply text-slate-500;
+    }
+
+    .sr-badge-dark {
+        @apply rounded-full bg-slate-900/90 text-white;
+    }
+
+    .sr-badge-subtle {
+        @apply inline-flex items-center rounded-full border border-slate-200 bg-slate-50 text-slate-700;
+    }
+
+    .sr-btn-primary {
+        @apply bg-slate-900 text-white hover:bg-slate-700 transition-colors;
+    }
+
+    .sr-chip-amenity {
+        @apply inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50 text-amber-800;
+    }
+
+    .sr-chip-amenity-icon {
+        @apply text-amber-700;
+    }
+
+    .sr-chip-accent {
+        @apply rounded-full border border-slate-500/70 bg-slate-900/40;
+    }
+}
