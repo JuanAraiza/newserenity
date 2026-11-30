@@ -23,7 +23,7 @@ class RatesRelationManager extends RelationManager
     public function form(Schema $schema): Schema
     {
         return $schema
-            ->components([
+            ->schema([
                 Select::make('rate_season_id')
                     ->label('Temporada')
                     ->relationship('season', 'name')

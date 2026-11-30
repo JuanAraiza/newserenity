@@ -4,7 +4,7 @@ namespace App\Filament\Resources\PropertyMaintenancePlans\Schemas;
 
 use App\Models\PropertyMaintenancePlan;
 use Filament\Forms\Components\DatePicker;
-use Filament\Forms\Components\Section;
+use Filament\Schemas\Components\Section;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Textarea;
@@ -19,7 +19,7 @@ class PropertyMaintenancePlanForm
             ->components([
                 Section::make('Plan')
                     ->columns(2)
-                    ->schema([
+                    ->components([
                         Select::make('property_id')
                             ->label('Propiedad')
                             ->relationship('property', 'name')

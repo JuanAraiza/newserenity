@@ -4,7 +4,7 @@ namespace App\Filament\Resources\PropertyMaintenanceLogs\Schemas;
 
 use App\Models\PropertyMaintenanceLog;
 use Filament\Forms\Components\DatePicker;
-use Filament\Forms\Components\Section;
+use Filament\Schemas\Components\Section;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Textarea;
@@ -18,7 +18,7 @@ class PropertyMaintenanceLogForm
             ->components([
                 Section::make('Registro')
                     ->columns(2)
-                    ->schema([
+                    ->components([
                         Select::make('property_id')
                             ->label('Propiedad')
                             ->relationship('property', 'name')

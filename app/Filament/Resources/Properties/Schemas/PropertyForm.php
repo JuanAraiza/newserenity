@@ -2,7 +2,7 @@
 
 namespace App\Filament\Resources\Properties\Schemas;
 
-use Filament\Forms\Components\Section;
+use Filament\Schemas\Components\Section;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Textarea;
@@ -17,7 +17,7 @@ class PropertyForm
             ->components([
                 Section::make('Información general')
                     ->columns(2)
-                    ->schema([
+                    ->components([
                         TextInput::make('legacy_id')
                             ->label('Legacy ID')
                             ->numeric(),
@@ -47,7 +47,7 @@ class PropertyForm
                     ]),
                 Section::make('Capacidad y precios')
                     ->columns(3)
-                    ->schema([
+                    ->components([
                         TextInput::make('bedrooms')
                             ->label('Habitaciones')
                             ->numeric()
@@ -76,7 +76,7 @@ class PropertyForm
                             ->minValue(0),
                     ]),
                 Section::make('Contenido')
-                    ->schema([
+                    ->components([
                         Textarea::make('short_description')
                             ->label('Descripción corta')
                             ->rows(3)
@@ -88,7 +88,7 @@ class PropertyForm
                     ]),
                 Section::make('Mapa y publicación')
                     ->columns(2)
-                    ->schema([
+                    ->components([
                         TextInput::make('map_lat')
                             ->label('Latitud')
                             ->numeric(),
@@ -117,7 +117,7 @@ class PropertyForm
                             ->required(),
                     ]),
                 Section::make('SEO')
-                    ->schema([
+                    ->components([
                         TextInput::make('meta_title')
                             ->label('Meta title')
                             ->maxLength(255),

@@ -1,0 +1,27 @@
+/* Estilos personalizados para el login de Filament */
+
+/* Hacer que el logo abarque todo el ancho del formulario */
+.fi-simple-page-header .fi-brand-logo {
+    display: block;
+    width: 100%;
+    margin: 0 auto 1.5rem;
+}
+
+.fi-simple-page-header .fi-brand-logo img {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Ajustar el contenedor del formulario si es necesario */
+.fi-simple-page-form {
+    width: 100%;
+}
+
+/* Garantizar que el contenedor principal sea responsive */
+.fi-simple-page-content {
+    width: 100%;
+}
+

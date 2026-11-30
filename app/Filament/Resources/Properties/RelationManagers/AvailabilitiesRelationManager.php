@@ -23,7 +23,7 @@ class AvailabilitiesRelationManager extends RelationManager
     public function form(Schema $schema): Schema
     {
         return $schema
-            ->components([
+            ->schema([
                 DatePicker::make('start_date')
                     ->label('Inicio')
                     ->required(),

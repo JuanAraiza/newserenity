@@ -2,10 +2,10 @@
 
 namespace App\Filament\Resources\MaintenanceStaff\Schemas;
 
-use Filament\Forms\Components\Section;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\Toggle;
+use Filament\Schemas\Components\Section;
 use Filament\Schemas\Schema;
 
 class MaintenanceStaffForm
@@ -16,7 +16,7 @@ class MaintenanceStaffForm
             ->components([
                 Section::make('Información del personal')
                     ->columns(2)
-                    ->schema([
+                    ->components([
                         TextInput::make('name')
                             ->label('Nombre')
                             ->required()

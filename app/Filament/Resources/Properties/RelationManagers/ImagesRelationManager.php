@@ -26,7 +26,7 @@ class ImagesRelationManager extends RelationManager
     public function form(Schema $schema): Schema
     {
         return $schema
-            ->components([
+            ->schema([
                 FileUpload::make('path')
                     ->label('Imagen')
                     ->disk('public')

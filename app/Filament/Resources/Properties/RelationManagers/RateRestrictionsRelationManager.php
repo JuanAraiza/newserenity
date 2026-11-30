@@ -22,7 +22,7 @@ class RateRestrictionsRelationManager extends RelationManager
     public function form(Schema $schema): Schema
     {
         return $schema
-            ->components([
+            ->schema([
                 TextInput::make('legacy_id')
                     ->label('Legacy ID')
                     ->numeric(),

@@ -43,3 +43,24 @@
         @apply rounded-full border border-slate-500/70 bg-slate-900/40;
     }
 }
+
+/* Personalización del logo en el login de Filament */
+@layer utilities {
+    /* Logo abarque todo el ancho del formulario */
+    .fi-simple-page-logo img,
+    .fi-simple-page .fi-brand-logo img {
+        @apply w-full h-auto max-w-full;
+    }
+
+    /* Contenedor del logo */
+    .fi-simple-page-logo,
+    .fi-simple-page .fi-brand-logo {
+        @apply w-full mb-6;
+    }
+
+    /* Ajustar altura específica si es necesario */
+    .fi-simple-page-logo img {
+        @apply max-h-40;
+    }
+}
+
